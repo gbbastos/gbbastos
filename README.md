@@ -18,9 +18,9 @@ Backend developer and automation engineer with professional experience building,
 
 I specialize in **web scraping**, **web crawling**, and **automation workflows** — currently maintaining a fleet of 100+ production crawlers at [Iprazos](https://iprazos.com.br). I enjoy building systems that collect, process, and expose data through clean APIs.
 
-- 🔭 Currently working on: **GameDeals API** — aggregating free games & deals from Epic, Steam, and GOG
+- 🔭 Currently working on: **PromoGamer API** & **PriceWatch API** — open source portfolio projects
 - 🌍 Open to remote opportunities in backend and scraping-focused roles
-- 🎓 B.Sc. in Mathematical and Earth Sciences — UFRJ
+- 🎓 B.Sc. in Computer Science — Universidade Veiga de Almeida (UVA)
 
 ---
 
